@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="920" viewBox="0 0 1560 920">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17253d"/><stop offset=".58" stop-color="#34324a"/><stop offset="1" stop-color="#151b29"/></linearGradient>
+    <radialGradient id="heat"><stop stop-color="#ffe07a"/><stop offset=".38" stop-color="#f39638" stop-opacity=".8"/><stop offset="1" stop-color="#e8582c" stop-opacity="0"/></radialGradient>
+    <pattern id="wood" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#b87534"/><path d="M4 0v34M20 0v34M0 11h34M0 28h34" stroke="#75401e" stroke-width="4" opacity=".55"/><path d="M7 7l8 5M23 19l7 4" stroke="#e5a85d" stroke-width="3" opacity=".7"/></pattern>
+    <pattern id="iron" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#657d92"/><path d="M-4 13L13-4M8 32L32 8" stroke="#a8bdcd" stroke-width="5" opacity=".38"/></pattern>
+    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c68aff"/><stop offset=".48" stop-color="#7549c7"/><stop offset="1" stop-color="#38216e"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1560" height="920" fill="url(#sky)"/>
+  <ellipse cx="905" cy="402" rx="520" ry="430" fill="url(#heat)" opacity=".9"/>
+  <g opacity=".45" fill="#0d1523">
+    <path d="M0 590V225h80v365H0zm92 0V125h178v465H92zm1280 0V178h188v412h-188z"/>
+    <path d="M270 590V350h180v240H270zm870 0V295h230v295h-230z"/>
+  </g>
+  <g stroke="#b96f35" stroke-width="8" opacity=".6"><path d="M0 604h1560"/><path d="M70 555h410M1110 545h410"/><path d="M148 125v420M1395 178v367"/></g>
+  <g fill="#ffd56b">
+    <rect x="495" y="144" width="13" height="13" transform="rotate(25 501 150)"/><rect x="1240" y="194" width="10" height="10" transform="rotate(18 1245 199)"/><rect x="1075" y="107" width="16" height="16" transform="rotate(32 1083 115)"/><rect x="699" y="260" width="9" height="9"/>
+  </g>
+  <g transform="translate(700 258)" stroke="#271a19" stroke-width="12" stroke-linejoin="round">
+    <path d="M120 20h164v148H120z" fill="url(#wood)"/>
+    <path d="M80 160h244v206H80z" fill="url(#wood)"/>
+    <path d="M-25 194H80v132H-25z" fill="url(#iron)"/>
+    <path d="M324 194h105v132H324z" fill="url(#gem)"/>
+    <path d="M-6 325h86v64H-42z" fill="url(#iron)"/>
+    <path d="M324 325h86l40 64H324z" fill="url(#gem)"/>
+    <path d="M105 365h82v178h-82z" fill="url(#iron)"/>
+    <path d="M217 365h82v178h-82z" fill="url(#gem)"/>
+  </g>
+  <path d="M822 282l28-42 24 34 29-55 28 53 24-34 29 44z" fill="#43291f" stroke="#261817" stroke-width="11" stroke-linejoin="round"/>
+  <g fill="#fff4d7" stroke="#291b19" stroke-width="8"><circle cx="866" cy="340" r="22"/><circle cx="938" cy="340" r="22"/></g>
+  <g fill="#273449"><circle cx="870" cy="344" r="9"/><circle cx="942" cy="344" r="9"/></g>
+  <path d="M861 380q42 36 84 0" fill="none" stroke="#291b19" stroke-width="11" stroke-linecap="round"/>
+  <g transform="translate(128 142)">
+    <text x="0" y="92" fill="#fff7e3" stroke="#5c321d" stroke-width="10" paint-order="stroke" font-family="system-ui,Segoe UI,sans-serif" font-size="112" font-weight="900">Pixel Forge</text>
+    <text x="8" y="180" fill="#ffc64e" stroke="#7d3e20" stroke-width="8" paint-order="stroke" font-family="system-ui,Segoe UI,sans-serif" font-size="82" font-weight="900" letter-spacing="13">ARENA</text>
+    <g transform="translate(12 220)"><rect width="34" height="34" fill="#b87534"/><rect x="50" width="34" height="34" fill="#657d92"/><rect x="100" width="34" height="34" fill="#7549c7"/></g>
+  </g>
+  <g transform="translate(125 600)">
+    <path d="M0 130h440l-58-73H58z" fill="#101724" stroke="#d8893b" stroke-width="10"/>
+    <path d="M108 57h224v73H108z" fill="#27354a"/>
+    <ellipse cx="220" cy="161" rx="215" ry="36" fill="#0a101c" opacity=".62"/>
+    <path d="M30 17l34 34M403 0l-37 44M216 0v40" stroke="#ffd162" stroke-width="12" stroke-linecap="square"/>
+  </g>
+  <ellipse cx="900" cy="844" rx="420" ry="47" fill="#070b12" opacity=".55" filter="url(#soft)"/>
+  <rect x="14" y="14" width="1532" height="892" rx="38" fill="none" stroke="#f0a846" stroke-width="12" opacity=".72"/>
+</svg>

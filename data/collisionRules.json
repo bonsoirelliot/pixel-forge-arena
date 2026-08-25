@@ -1,0 +1,67 @@
+{
+  "_comment": "Pair overrides for impact damage model. Liquids never deal impact damage.",
+  "defaults": {
+    "restitutionCombine": "multiply",
+    "frictionCombine": "minimum",
+    "damageMassRatio": 1.02,
+    "damageScale": 1
+  },
+  "pairs": [
+    {
+      "striker": "water",
+      "target": "iron",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    },
+    {
+      "striker": "lava",
+      "target": "stone",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    },
+    {
+      "striker": "water",
+      "target": "stone",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    },
+    {
+      "striker": "lava",
+      "target": "iron",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    },
+    {
+      "striker": "lava",
+      "target": "mud",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    },
+    {
+      "striker": "mud",
+      "target": "lava",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    },
+    {
+      "striker": "rubber",
+      "target": "*",
+      "damageMassRatio": 999,
+      "damageScale": 0,
+      "restitutionCombine": "maximum"
+    },
+    {
+      "striker": "*",
+      "target": "rubber",
+      "damageMassRatio": 999,
+      "damageScale": 0,
+      "restitutionCombine": "maximum"
+    },
+    {
+      "striker": "*",
+      "target": "honey",
+      "damageMassRatio": 999,
+      "damageScale": 0
+    }
+  ]
+}

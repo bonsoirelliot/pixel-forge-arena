@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#181d38" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png" />
+    <title>Pixel Forge Arena</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        min-height: 100dvh;
+        overflow: hidden;
+        background: #181d38;
+        overscroll-behavior: none;
+      }
+
+      #game-container {
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        padding:
+          env(safe-area-inset-top)
+          env(safe-area-inset-right)
+          env(safe-area-inset-bottom)
+          env(safe-area-inset-left);
+      }
+
+      #game-container canvas {
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+        touch-action: none;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+
+      #orientation-lock {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: max(24px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right))
+          max(24px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+        background: #181d38;
+        color: #fff8e8;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        touch-action: none;
+        user-select: none;
+      }
+
+      .orientation-card {
+        width: min(100%, 360px);
+        padding: 32px 24px;
+        border: 2px solid #887355;
+        border-radius: 18px;
+        background: #262f47;
+        box-shadow: 0 12px 36px rgb(0 0 0 / 28%);
+      }
+
+      .orientation-icon {
+        margin-bottom: 16px;
+        color: #ffc83d;
+        font-size: 52px;
+        line-height: 1;
+      }
+
+      .orientation-title {
+        margin-bottom: 10px;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      .orientation-hint {
+        color: #cbd5e1;
+        font-size: 16px;
+        line-height: 1.45;
+      }
+
+      .orientation-copy-en {
+        display: none;
+      }
+
+      html[lang='en'] .orientation-copy-ru {
+        display: none;
+      }
+
+      html[lang='en'] .orientation-copy-en {
+        display: block;
+      }
+
+      @media (orientation: portrait) {
+        #game-container,
+        #game-container canvas {
+          pointer-events: none;
+        }
+
+        #orientation-lock {
+          display: flex;
+        }
+      }
+
+    </style>
+    <!-- Yandex Games SDK: one shared initialization promise for every platform consumer. -->
+    <script>
+      window.__ysdkInitPromise = new Promise(function (resolve, reject) {
+        const script = document.createElement('script');
+        script.src = '/sdk.js';
+        script.async = true;
+        script.onload = function () {
+          if (!window.YaGames) {
+            reject(new Error('Yandex Games SDK loaded without YaGames'));
+            return;
+          }
+          resolve(window.YaGames.init());
+        };
+        script.onerror = function () {
+          reject(new Error('Failed to load Yandex Games SDK'));
+        };
+        document.head.appendChild(script);
+      });
+      // The game awaits the same promise below; attach an immediate rejection
+      // handler as well so a very fast network failure is never reported as an
+      // unhandled promise rejection before the module bundle starts.
+      window.__ysdkInitPromise.catch(function () {});
+    </script>
+  </head>
+  <body>
+    <div id="game-container"></div>
+    <div id="orientation-lock" role="status" aria-live="polite">
+      <div class="orientation-card">
+        <div class="orientation-icon" aria-hidden="true">↻</div>
+        <div class="orientation-copy-ru">
+          <div class="orientation-title">Поверните устройство</div>
+          <div class="orientation-hint">Игра работает в альбомной ориентации.</div>
+        </div>
+        <div class="orientation-copy-en">
+          <div class="orientation-title">Rotate your device</div>
+          <div class="orientation-hint">This game plays in landscape orientation.</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+Pixel Forge Arena — asset credits
+
+Battle music:
+"Clash Defiant" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/
+Track page: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600003
+
+Material textures:
+Texture Pack by Lynocs — CC0 1.0
+https://lynocs.itch.io/texture-pack
+
+Interface icons:
+Kenney Game Icons — CC0 1.0
+https://kenney.nl/assets/game-icons

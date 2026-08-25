@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1a2841"/>
+      <stop offset="0.58" stop-color="#313453"/>
+      <stop offset="1" stop-color="#121a2c"/>
+    </linearGradient>
+    <radialGradient id="fire" cx="50%" cy="42%" r="48%">
+      <stop stop-color="#ffd66b" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ef8b32" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ef5d2f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="wood" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#b87534"/>
+      <path d="M3 0v24M14 0v24M0 7h24M0 19h24" stroke="#7c431f" stroke-width="3" opacity=".55"/>
+      <path d="M6 5l5 3M16 14l5 3" stroke="#e3a55c" stroke-width="2" opacity=".65"/>
+    </pattern>
+    <pattern id="steel" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#607a91"/>
+      <path d="M0 20L20 0M-5 5L5-5M15 25L25 15" stroke="#9db4c6" stroke-width="4" opacity=".38"/>
+    </pattern>
+    <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b57bff"/>
+      <stop offset=".5" stop-color="#6e3fba"/>
+      <stop offset="1" stop-color="#39226f"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="54" fill="url(#bg)"/>
+  <circle cx="256" cy="224" r="206" fill="url(#fire)"/>
+  <path d="M53 420h406v92H53z" fill="#101827" opacity=".7"/>
+  <path d="M154 428h204l-31-38H185z" fill="#101724" stroke="#df8b3c" stroke-width="6"/>
+  <path d="M203 388h106v40H203z" fill="#1d293b"/>
+  <g filter="url(#glow)" fill="#ffd365">
+    <rect x="91" y="121" width="10" height="10" transform="rotate(20 96 126)"/>
+    <rect x="410" y="169" width="8" height="8" transform="rotate(35 414 173)"/>
+    <rect x="373" y="84" width="12" height="12" transform="rotate(20 379 90)"/>
+    <rect x="125" y="226" width="7" height="7"/>
+  </g>
+  <g stroke="#2a1b19" stroke-width="10" stroke-linejoin="round">
+    <path d="M194 150h124v116H194z" fill="url(#wood)"/>
+    <path d="M168 257h176v133H168z" fill="url(#wood)"/>
+    <path d="M96 278h72v88H96z" fill="url(#steel)"/>
+    <path d="M344 278h72v88h-72z" fill="url(#crystal)"/>
+    <path d="M111 365h57v42h-77z" fill="url(#steel)"/>
+    <path d="M344 365h57l20 42h-77z" fill="url(#crystal)"/>
+  </g>
+  <path d="M198 153l22-30 17 25 20-40 20 39 17-25 21 31z" fill="#452a20" stroke="#251816" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="#fff4d8" stroke="#2a1b19" stroke-width="7">
+    <circle cx="229" cy="207" r="18"/>
+    <circle cx="283" cy="207" r="18"/>
+  </g>
+  <g fill="#263344"><circle cx="232" cy="210" r="8"/><circle cx="286" cy="210" r="8"/></g>
+  <path d="M225 233q31 31 62 0" fill="none" stroke="#2a1b19" stroke-width="9" stroke-linecap="round"/>
+  <path d="M175 300h162" stroke="#f5ca67" stroke-width="7" opacity=".82"/>
+  <circle cx="188" cy="314" r="7" fill="#f8d777"/>
+  <circle cx="324" cy="314" r="7" fill="#f8d777"/>
+  <rect x="8" y="8" width="496" height="496" rx="48" fill="none" stroke="#f6bd54" stroke-width="10" opacity=".75"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="520" viewBox="0 0 1560 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17253d"/><stop offset=".55" stop-color="#34324a"/><stop offset="1" stop-color="#111928"/></linearGradient>
+    <radialGradient id="heat"><stop stop-color="#ffdc73"/><stop offset=".4" stop-color="#ed8b35" stop-opacity=".72"/><stop offset="1" stop-color="#e75d30" stop-opacity="0"/></radialGradient>
+    <pattern id="wood" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#b87534"/><path d="M3 0v28M17 0v28M0 9h28M0 23h28" stroke="#75401e" stroke-width="3" opacity=".55"/><path d="M6 6l7 4M19 16l6 4" stroke="#e5a85d" stroke-width="2" opacity=".7"/></pattern>
+    <pattern id="iron" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#657d92"/><path d="M-4 10L10-4M7 28L28 7" stroke="#a8bdcd" stroke-width="4" opacity=".4"/></pattern>
+    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c68aff"/><stop offset=".48" stop-color="#7549c7"/><stop offset="1" stop-color="#38216e"/></linearGradient>
+  </defs>
+  <rect width="1560" height="520" fill="url(#bg)"/>
+  <ellipse cx="1090" cy="240" rx="500" ry="350" fill="url(#heat)"/>
+  <g fill="#0d1523" opacity=".48"><rect x="0" y="140" width="92" height="380"/><rect x="110" y="74" width="210" height="446"/><rect x="1325" y="90" width="235" height="430"/><rect x="345" y="280" width="160" height="240"/></g>
+  <g stroke="#a76033" stroke-width="7" opacity=".62"><path d="M0 412h1560"/><path d="M53 374h470M1275 355h285"/><path d="M117 75v340M1395 92v325"/></g>
+  <g transform="translate(96 102)">
+    <text x="0" y="94" fill="#fff7e3" stroke="#5c321d" stroke-width="10" paint-order="stroke" font-family="system-ui,Segoe UI,sans-serif" font-size="112" font-weight="900">Pixel Forge</text>
+    <text x="5" y="190" fill="#ffc64e" stroke="#7d3e20" stroke-width="8" paint-order="stroke" font-family="system-ui,Segoe UI,sans-serif" font-size="88" font-weight="900" letter-spacing="14">ARENA</text>
+    <g transform="translate(10 224)"><rect width="42" height="42" fill="#b87534"/><rect x="62" width="42" height="42" fill="#657d92"/><rect x="124" width="42" height="42" fill="#7549c7"/><path d="M203 4h170l-28 34H231z" fill="#152135" stroke="#e39a44" stroke-width="6"/></g>
+  </g>
+  <g transform="translate(928 54)" stroke="#281a19" stroke-width="10" stroke-linejoin="round">
+    <path d="M105 35h135v120H105z" fill="url(#wood)"/>
+    <path d="M70 150h205v170H70z" fill="url(#wood)"/>
+    <path d="M-16 180h86v106h-86z" fill="url(#iron)"/>
+    <path d="M275 180h86v106h-86z" fill="url(#gem)"/>
+    <path d="M5 285h65v54h-95z" fill="url(#iron)"/>
+    <path d="M275 285h65l32 54h-97z" fill="url(#gem)"/>
+    <path d="M92 318h68v142H92z" fill="url(#iron)"/>
+    <path d="M185 318h68v142h-68z" fill="url(#gem)"/>
+  </g>
+  <path d="M1035 91l24-36 20 29 24-47 24 45 20-29 23 38z" fill="#43291f" stroke="#261817" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="#fff4d7" stroke="#291b19" stroke-width="7"><circle cx="1073" cy="137" r="18"/><circle cx="1133" cy="137" r="18"/></g>
+  <g fill="#273449"><circle cx="1076" cy="140" r="8"/><circle cx="1136" cy="140" r="8"/></g>
+  <path d="M1070 170q34 31 68 0" fill="none" stroke="#291b19" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#ffd56b"><rect x="824" y="84" width="12" height="12" transform="rotate(25 830 90)"/><rect x="1348" y="154" width="9" height="9"/><rect x="1272" y="68" width="14" height="14" transform="rotate(30 1279 75)"/></g>
+  <rect x="10" y="10" width="1540" height="500" rx="28" fill="none" stroke="#eea348" stroke-width="10" opacity=".76"/>
+</svg>

@@ -1,0 +1,1041 @@
+{
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Дерево",
+      "color": "#8B6914",
+      "density": 0.5,
+      "cost": 1,
+      "strength": 0.4,
+      "fireResistance": 0.1,
+      "electricResistance": 0.2,
+      "behavior": {
+        "flammable": true,
+        "porous": true,
+        "ignitionTemperature": 200,
+        "burnsTo": "charcoal"
+      },
+      "hardness": 2,
+      "blastResistance": 3,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪶",
+        "roleLabel": "лёгкое",
+        "shopPrice": 0,
+        "starter": true
+      }
+    },
+    {
+      "id": "stone",
+      "name": "Камень",
+      "color": "#6B7280",
+      "density": 1.2,
+      "cost": 3,
+      "strength": 0.8,
+      "fireResistance": 0.6,
+      "electricResistance": 0.3,
+      "behavior": {
+        "brittle": true,
+        "hardenable": true,
+        "hardensTo": "hardened_stone",
+        "meltingTemperature": 1200
+      },
+      "hardness": 1.5,
+      "blastResistance": 6,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪨",
+        "roleLabel": "крепкое",
+        "shopPrice": 40
+      }
+    },
+    {
+      "id": "mud",
+      "name": "Земля",
+      "color": "#92400E",
+      "density": 0.85,
+      "cost": 2,
+      "strength": 0.2,
+      "fireResistance": 0.08,
+      "electricResistance": 0.25,
+      "behavior": {
+        "porous": true,
+        "dissolvable": true
+      },
+      "hardness": 0.5,
+      "blastResistance": 0.5,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "iron",
+      "name": "Железо",
+      "color": "#9CA3AF",
+      "density": 2,
+      "cost": 5,
+      "strength": 0.95,
+      "fireResistance": 0.4,
+      "electricResistance": 0.1,
+      "behavior": {
+        "conductive": true,
+        "oxidizable": true,
+        "oxidizesTo": "rusted_iron",
+        "heatable": true,
+        "heatsTo": "heated_iron",
+        "meltable": true,
+        "meltingTemperature": 1538,
+        "thermalConductivity": 0.8
+      },
+      "hardness": 5,
+      "blastResistance": 6,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪨",
+        "roleLabel": "тяжёлое",
+        "shopPrice": 120
+      }
+    },
+    {
+      "id": "bone",
+      "name": "Кость",
+      "color": "#E8E0D0",
+      "density": 0.6,
+      "cost": 2,
+      "strength": 0.6,
+      "fireResistance": 0.15,
+      "electricResistance": 0.25,
+      "behavior": {
+        "flammable": true,
+        "brittle": true,
+        "ignitionTemperature": 250,
+        "burnsTo": "charcoal"
+      },
+      "hardness": 2,
+      "blastResistance": 2,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪶",
+        "roleLabel": "лёгкое",
+        "shopPrice": 60
+      }
+    },
+    {
+      "id": "crystal",
+      "name": "Кристалл",
+      "color": "#9333EA",
+      "density": 1.1,
+      "cost": 8,
+      "strength": 0.95,
+      "fireResistance": 0.2,
+      "electricResistance": 0.9,
+      "behavior": {
+        "brittle": true,
+        "magical": true
+      },
+      "hardness": 1.5,
+      "blastResistance": 1.5,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "✨",
+        "roleLabel": "магия",
+        "shopPrice": 180
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Золото",
+      "color": "#EAB308",
+      "density": 2.4,
+      "cost": 12,
+      "strength": 0.4,
+      "fireResistance": 0.5,
+      "electricResistance": 0.4,
+      "behavior": {
+        "conductive": true,
+        "heatable": true,
+        "heatsTo": "heated_gold",
+        "meltable": true,
+        "meltingTemperature": 1064,
+        "thermalConductivity": 0.95
+      },
+      "hardness": 3,
+      "blastResistance": 6,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "👑",
+        "roleLabel": "премиум",
+        "shopPrice": 200
+      }
+    },
+    {
+      "id": "lava",
+      "name": "Лава",
+      "color": "#DC2626",
+      "density": 1,
+      "cost": 10,
+      "fireResistance": 0.95,
+      "electricResistance": 0.2,
+      "visual": {
+        "animated": true,
+        "liquid": true
+      },
+      "behavior": {
+        "ignitionSource": true,
+        "selfBurning": true,
+        "meltable": false,
+        "quenchesTo": "stone"
+      },
+      "hardness": 0.2,
+      "blastResistance": 100,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.06,
+        "frictionStatic": 0.1,
+        "restitution": 0.03,
+        "frictionAir": 0.05
+      }
+    },
+    {
+      "id": "water",
+      "name": "Вода",
+      "color": "#38BDF8",
+      "density": 0.55,
+      "cost": 2,
+      "fireResistance": 0.85,
+      "electricResistance": 0.5,
+      "visual": {
+        "animated": true,
+        "liquid": true
+      },
+      "behavior": {
+        "freezable": true,
+        "conductive": true,
+        "meltingTemperature": 0,
+        "freezesTo": "ice"
+      },
+      "hardness": 0.2,
+      "blastResistance": 100,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.06,
+        "frictionStatic": 0.1,
+        "restitution": 0.03,
+        "frictionAir": 0.05
+      }
+    },
+    {
+      "id": "rubber",
+      "name": "Резина",
+      "color": "#16A34A",
+      "density": 0.28,
+      "cost": 4,
+      "strength": 0.42,
+      "fireResistance": 0.05,
+      "electricResistance": 0.15,
+      "behavior": {
+        "elastic": true,
+        "flammable": true,
+        "vaporizable": true,
+        "ignitionTemperature": 180,
+        "burnsTo": "charcoal"
+      },
+      "hardness": 0.5,
+      "blastResistance": 0,
+      "slipperiness": 0.55,
+      "fallDamageMultiplier": 0.35,
+      "knockbackResistance": 0.72,
+      "physics": {
+        "friction": 0.5,
+        "frictionStatic": 0.58,
+        "restitution": 0.82,
+        "frictionAir": 0.008
+      },
+      "breakable": false,
+      "forge": {
+        "paintable": true,
+        "icon": "⚡",
+        "roleLabel": "прыгучее",
+        "shopPrice": 50
+      }
+    },
+    {
+      "id": "charcoal",
+      "name": "Уголь",
+      "color": "#2D2A26",
+      "density": 0.35,
+      "cost": 0,
+      "fireResistance": 0.85,
+      "electricResistance": 0.3,
+      "behavior": {
+        "ignitionSource": true,
+        "selfBurning": true
+      },
+      "hardness": 5,
+      "blastResistance": 6,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "hardened_stone",
+      "name": "Закалённый камень",
+      "color": "#52525B",
+      "density": 1.3,
+      "cost": 4,
+      "fireResistance": 0.85,
+      "electricResistance": 0.35,
+      "behavior": {
+        "brittle": true,
+        "hardened": true
+      },
+      "hardness": 50,
+      "blastResistance": 1200,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.15,
+      "physics": {
+        "friction": 0.94,
+        "frictionStatic": 0.98,
+        "restitution": 0.01,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "rusted_iron",
+      "name": "Ржавчина",
+      "color": "#A16207",
+      "density": 1.8,
+      "cost": 2,
+      "fireResistance": 0.25,
+      "electricResistance": 0.05,
+      "behavior": {
+        "brittle": true
+      },
+      "hardness": 3,
+      "blastResistance": 3,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "heated_iron",
+      "name": "Раскалённое железо",
+      "color": "#F97316",
+      "density": 2,
+      "cost": 5,
+      "fireResistance": 0.55,
+      "electricResistance": 0.1,
+      "behavior": {
+        "conductive": true,
+        "ignitionSource": true,
+        "coolsTo": "iron",
+        "thermalConductivity": 0.8
+      },
+      "hardness": 5,
+      "blastResistance": 6,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "heated_gold",
+      "name": "Раскалённое золото",
+      "color": "#FDE047",
+      "density": 2.4,
+      "cost": 12,
+      "fireResistance": 0.6,
+      "electricResistance": 0.4,
+      "behavior": {
+        "conductive": true,
+        "ignitionSource": true,
+        "coolsTo": "gold",
+        "thermalConductivity": 0.95
+      },
+      "hardness": 3,
+      "blastResistance": 6,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "ice",
+      "name": "Лёд",
+      "color": "#A5F3FC",
+      "density": 0.45,
+      "cost": 3,
+      "strength": 0.4,
+      "fireResistance": 0.1,
+      "electricResistance": 0.35,
+      "behavior": {
+        "brittle": true,
+        "meltable": true,
+        "freezable": true,
+        "meltingTemperature": 0,
+        "meltsTo": "water"
+      },
+      "hardness": 0.5,
+      "blastResistance": 0.5,
+      "slipperiness": 0.98,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.02,
+        "frictionStatic": 0.04,
+        "restitution": 0.05,
+        "frictionAir": 0.02
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "❄",
+        "roleLabel": "скользкое",
+        "shopPrice": 80
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Мёд",
+      "color": "#FBBF24",
+      "density": 0.85,
+      "cost": 4,
+      "fireResistance": 0.05,
+      "electricResistance": 0.2,
+      "behavior": {
+        "flammable": true,
+        "dissolvable": true,
+        "burnsTo": "charcoal"
+      },
+      "hardness": 0,
+      "blastResistance": 0,
+      "slipperiness": 0.4,
+      "fallDamageMultiplier": 0.2,
+      "knockbackResistance": 0.45,
+      "physics": {
+        "friction": 0.88,
+        "frictionStatic": 0.95,
+        "restitution": 0.02,
+        "frictionAir": 0.06
+      },
+      "breakable": false
+    },
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "color": "#EF4444",
+      "density": 0.7,
+      "cost": 15,
+      "fireResistance": 0,
+      "electricResistance": 0.1,
+      "behavior": {
+        "ignitionTemperature": 80
+      },
+      "hardness": 0,
+      "blastResistance": 0,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "breakable": false
+    },
+    {
+      "id": "target",
+      "name": "Цель",
+      "color": "#E879F9",
+      "density": 0.45,
+      "cost": 0,
+      "strength": 0.35,
+      "fireResistance": 0,
+      "electricResistance": 1,
+      "visual": {
+        "animated": true
+      },
+      "behavior": {
+        "brittle": true
+      },
+      "hardness": 1.5,
+      "blastResistance": 2,
+      "slipperiness": 0.6,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.45,
+        "frictionStatic": 0.55,
+        "restitution": 0.12,
+        "frictionAir": 0.03
+      }
+    },
+    {
+      "id": "copper",
+      "name": "Медь",
+      "color": "#C2783A",
+      "density": 1.45,
+      "cost": 4,
+      "strength": 0.72,
+      "fireResistance": 0.35,
+      "electricResistance": 0.08,
+      "behavior": {
+        "conductive": true,
+        "oxidizable": true,
+        "oxidizesTo": "rusted_iron",
+        "heatable": true,
+        "heatsTo": "heated_iron"
+      },
+      "hardness": 3.5,
+      "blastResistance": 4,
+      "slipperiness": 0.55,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.05,
+      "physics": {
+        "friction": 0.42,
+        "frictionStatic": 0.5,
+        "restitution": 0.06,
+        "frictionAir": 0.028
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🔶",
+        "roleLabel": "металл",
+        "shopPrice": 55
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "Бронза",
+      "color": "#B8860B",
+      "density": 1.65,
+      "cost": 5,
+      "strength": 0.78,
+      "fireResistance": 0.42,
+      "electricResistance": 0.12,
+      "behavior": {
+        "conductive": true,
+        "heatable": true,
+        "heatsTo": "heated_iron"
+      },
+      "hardness": 4,
+      "blastResistance": 5,
+      "slipperiness": 0.55,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.08,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.48,
+        "restitution": 0.05,
+        "frictionAir": 0.026
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🔶",
+        "roleLabel": "сплав",
+        "shopPrice": 70
+      }
+    },
+    {
+      "id": "steel",
+      "name": "Сталь",
+      "color": "#64748B",
+      "density": 2.15,
+      "cost": 6,
+      "strength": 0.98,
+      "fireResistance": 0.5,
+      "electricResistance": 0.08,
+      "behavior": {
+        "conductive": true,
+        "heatable": true,
+        "heatsTo": "heated_iron",
+        "hardenable": true,
+        "hardensTo": "hardened_stone"
+      },
+      "hardness": 5.5,
+      "blastResistance": 7,
+      "slipperiness": 0.5,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.18,
+      "physics": {
+        "friction": 0.38,
+        "frictionStatic": 0.46,
+        "restitution": 0.03,
+        "frictionAir": 0.024
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "⚙",
+        "roleLabel": "броня",
+        "shopPrice": 110
+      }
+    },
+    {
+      "id": "slate",
+      "name": "Сланец",
+      "color": "#475569",
+      "density": 1.05,
+      "cost": 3,
+      "strength": 0.7,
+      "fireResistance": 0.55,
+      "electricResistance": 0.28,
+      "behavior": {
+        "brittle": true,
+        "hardenable": true,
+        "hardensTo": "hardened_stone"
+      },
+      "hardness": 1.8,
+      "blastResistance": 5,
+      "slipperiness": 0.58,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.04,
+      "physics": {
+        "friction": 0.42,
+        "frictionStatic": 0.5,
+        "restitution": 0.04,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪨",
+        "roleLabel": "плитка",
+        "shopPrice": 35
+      }
+    },
+    {
+      "id": "marble",
+      "name": "Мрамор",
+      "color": "#F5F5F4",
+      "density": 1.35,
+      "cost": 4,
+      "strength": 0.75,
+      "fireResistance": 0.62,
+      "electricResistance": 0.3,
+      "behavior": {
+        "brittle": true,
+        "hardenable": true,
+        "hardensTo": "hardened_stone"
+      },
+      "hardness": 2,
+      "blastResistance": 5.5,
+      "slipperiness": 0.52,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.06,
+      "physics": {
+        "friction": 0.36,
+        "frictionStatic": 0.44,
+        "restitution": 0.05,
+        "frictionAir": 0.028
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪨",
+        "roleLabel": "белое",
+        "shopPrice": 75
+      }
+    },
+    {
+      "id": "leather",
+      "name": "Кожа",
+      "color": "#92400E",
+      "density": 0.55,
+      "cost": 3,
+      "strength": 0.55,
+      "fireResistance": 0.12,
+      "electricResistance": 0.22,
+      "behavior": {
+        "flammable": true,
+        "porous": true,
+        "ignitionTemperature": 220,
+        "burnsTo": "charcoal"
+      },
+      "hardness": 1.2,
+      "blastResistance": 2,
+      "slipperiness": 0.58,
+      "fallDamageMultiplier": 0.85,
+      "knockbackResistance": 0.35,
+      "physics": {
+        "friction": 0.48,
+        "frictionStatic": 0.56,
+        "restitution": 0.12,
+        "frictionAir": 0.025
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🛡",
+        "roleLabel": "гибкое",
+        "shopPrice": 45
+      }
+    },
+    {
+      "id": "glass",
+      "name": "Стекло",
+      "color": "#BAE6FD",
+      "density": 0.75,
+      "cost": 4,
+      "strength": 0.35,
+      "fireResistance": 0.18,
+      "electricResistance": 0.4,
+      "behavior": {
+        "brittle": true
+      },
+      "hardness": 0.8,
+      "blastResistance": 0.8,
+      "slipperiness": 0.45,
+      "fallDamageMultiplier": 1.1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.22,
+        "frictionStatic": 0.28,
+        "restitution": 0.08,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "💎",
+        "roleLabel": "хрупкое",
+        "shopPrice": 65
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Обсидиан",
+      "color": "#1E1B4B",
+      "density": 1.55,
+      "cost": 7,
+      "strength": 0.92,
+      "fireResistance": 0.35,
+      "electricResistance": 0.55,
+      "behavior": {
+        "brittle": true,
+        "magical": true
+      },
+      "hardness": 2.2,
+      "blastResistance": 2,
+      "slipperiness": 0.5,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.02,
+      "physics": {
+        "friction": 0.34,
+        "frictionStatic": 0.4,
+        "restitution": 0.06,
+        "frictionAir": 0.028
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🗡",
+        "roleLabel": "острое",
+        "shopPrice": 130
+      }
+    },
+    {
+      "id": "magnetite",
+      "name": "Магнетит",
+      "color": "#312E81",
+      "density": 1.95,
+      "cost": 6,
+      "strength": 0.88,
+      "fireResistance": 0.38,
+      "electricResistance": 0.05,
+      "behavior": {
+        "conductive": true,
+        "magical": true
+      },
+      "hardness": 4.5,
+      "blastResistance": 5,
+      "slipperiness": 0.52,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0.22,
+      "physics": {
+        "friction": 0.44,
+        "frictionStatic": 0.52,
+        "restitution": 0.04,
+        "frictionAir": 0.026
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🧲",
+        "roleLabel": "магнит",
+        "shopPrice": 125
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Угольки",
+      "color": "#F97316",
+      "density": 0.5,
+      "cost": 5,
+      "strength": 0.5,
+      "fireResistance": 0.72,
+      "electricResistance": 0.2,
+      "behavior": {
+        "ignitionSource": true,
+        "flammable": true,
+        "selfBurning": true,
+        "burnsTo": "charcoal"
+      },
+      "hardness": 2.5,
+      "blastResistance": 3,
+      "slipperiness": 0.55,
+      "fallDamageMultiplier": 0.9,
+      "knockbackResistance": 0.05,
+      "physics": {
+        "friction": 0.4,
+        "frictionStatic": 0.48,
+        "restitution": 0.06,
+        "frictionAir": 0.03
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🔥",
+        "roleLabel": "жаркое",
+        "shopPrice": 100
+      }
+    },
+    {
+      "id": "frostglass",
+      "name": "Морозное стекло",
+      "color": "#A5F3FC",
+      "density": 0.9,
+      "cost": 6,
+      "strength": 0.65,
+      "fireResistance": 0.15,
+      "electricResistance": 0.5,
+      "behavior": {
+        "brittle": true,
+        "freezable": true,
+        "magical": true,
+        "meltingTemperature": 5,
+        "meltsTo": "water"
+      },
+      "hardness": 1,
+      "blastResistance": 1.2,
+      "slipperiness": 0.92,
+      "fallDamageMultiplier": 0.95,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.04,
+        "frictionStatic": 0.06,
+        "restitution": 0.1,
+        "frictionAir": 0.018
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "❄",
+        "roleLabel": "мороз",
+        "shopPrice": 85
+      }
+    },
+    {
+      "id": "amethyst",
+      "name": "Аметист",
+      "color": "#A855F7",
+      "density": 1.15,
+      "cost": 7,
+      "strength": 0.9,
+      "fireResistance": 0.22,
+      "electricResistance": 0.85,
+      "behavior": {
+        "brittle": true,
+        "magical": true
+      },
+      "hardness": 1.6,
+      "blastResistance": 1.8,
+      "slipperiness": 0.5,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.36,
+        "frictionStatic": 0.42,
+        "restitution": 0.07,
+        "frictionAir": 0.028
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "✨",
+        "roleLabel": "редкое",
+        "shopPrice": 95
+      }
+    },
+    {
+      "id": "sapphire",
+      "name": "Сапфир",
+      "color": "#2563EB",
+      "density": 1.25,
+      "cost": 8,
+      "strength": 0.93,
+      "fireResistance": 0.28,
+      "electricResistance": 0.88,
+      "behavior": {
+        "brittle": true,
+        "magical": true
+      },
+      "hardness": 1.7,
+      "blastResistance": 2,
+      "slipperiness": 0.48,
+      "fallDamageMultiplier": 1,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.34,
+        "frictionStatic": 0.4,
+        "restitution": 0.06,
+        "frictionAir": 0.026
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "✨",
+        "roleLabel": "синее",
+        "shopPrice": 140
+      }
+    },
+    {
+      "id": "coral",
+      "name": "Коралл",
+      "color": "#FB7185",
+      "density": 0.62,
+      "cost": 4,
+      "strength": 0.48,
+      "fireResistance": 0.08,
+      "electricResistance": 0.3,
+      "behavior": {
+        "porous": true,
+        "brittle": true
+      },
+      "hardness": 1.1,
+      "blastResistance": 1.5,
+      "slipperiness": 0.5,
+      "fallDamageMultiplier": 0.8,
+      "knockbackResistance": 0.28,
+      "physics": {
+        "friction": 0.46,
+        "frictionStatic": 0.54,
+        "restitution": 0.18,
+        "frictionAir": 0.022
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🪸",
+        "roleLabel": "мягкое",
+        "shopPrice": 48
+      }
+    },
+    {
+      "id": "void_crystal",
+      "name": "Пустотный кристалл",
+      "color": "#4C1D95",
+      "density": 1.05,
+      "cost": 10,
+      "strength": 0.96,
+      "fireResistance": 0.4,
+      "electricResistance": 0.95,
+      "behavior": {
+        "brittle": true,
+        "magical": true
+      },
+      "hardness": 1.4,
+      "blastResistance": 1.6,
+      "slipperiness": 0.42,
+      "fallDamageMultiplier": 0.75,
+      "knockbackResistance": 0,
+      "physics": {
+        "friction": 0.3,
+        "frictionStatic": 0.36,
+        "restitution": 0.12,
+        "frictionAir": 0.02
+      },
+      "forge": {
+        "paintable": true,
+        "icon": "🌌",
+        "roleLabel": "пустота",
+        "shopPrice": 180
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  { "slug": "tree-bark", "folder": "Tree Bark", "frame": 1 },
+  { "slug": "stone-wall", "folder": "Stone Wall", "frame": 1 },
+  { "slug": "metal-plates", "folder": "Metal Plates", "frame": 1 },
+  { "slug": "water-4", "folder": "Water", "frame": 4 },
+  { "slug": "water-5", "folder": "Water", "frame": 5 },
+  { "slug": "ground", "folder": "Ground", "frame": 1 },
+  { "slug": "lava-6", "folder": "Lava", "frame": 6 },
+  { "slug": "lava-2", "folder": "Lava", "frame": 2 },
+  { "slug": "mud", "folder": "Mud", "frame": 1 },
+  { "slug": "flesh-5", "folder": "Flesh", "frame": 5 },
+  { "slug": "flesh-3", "folder": "Flesh", "frame": 3 },
+  { "slug": "flesh-2", "folder": "Flesh", "frame": 2 }
+]

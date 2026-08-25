@@ -1,0 +1,31 @@
+{
+  "name": "pixel-forge-arena",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "check:yandex": "npm run build && node scripts/check-yandex-release.mjs",
+    "release:yandex": "npm run check:yandex && node scripts/package-yandex-release.mjs",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "assets:optimize": "node scripts/optimize-material-assets.mjs",
+    "assets:optimize-release": "node scripts/optimize-release-media.mjs",
+    "assets:fix-channels": "node scripts/fix-material-png-channels.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "@types/node": "^22.15.21",
+    "bmp-js": "^0.1.0",
+    "happy-dom": "^20.10.6",
+    "sharp": "^0.35.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^4.1.10"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
